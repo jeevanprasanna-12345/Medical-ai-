@@ -1,0 +1,20 @@
+import java.util.*;
+
+public class DiseaseDB {
+
+    public static Map<String, List<String>> getDiseases() {
+
+        Map<String, List<String>> diseases = new HashMap<>();
+
+        diseases.put("Common Cold", Arrays.asList("cough", "sneezing", "runny nose"));
+        diseases.put("Flu", Arrays.asList("fever", "cough", "body pain"));
+        diseases.put("COVID-19", Arrays.asList("fever", "cough", "breathing problem"));
+        diseases.put("Dengue", Arrays.asList("fever", "headache", "joint pain"));
+        diseases.put("Malaria", Arrays.asList("fever", "chills", "sweating"));
+        diseases.put("Food Poisoning", Arrays.asList("vomiting", "diarrhea", "stomach pain"));
+        diseases.put("Migraine", Arrays.asList("headache", "nausea"));
+        diseases.put("Heart Disease", Arrays.asList("chest pain", "shortness of breath"));
+
+        return diseases;
+    }
+}
